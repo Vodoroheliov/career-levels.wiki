@@ -34,7 +34,7 @@ Each user can have one of two roles: *ADMIN* or *USER*.
 There he can modify each item. For example on all-users page he can add new users, edit or delete.
 Also admin can visit progress pages of other users and to promote there career level.
 
-Regular **user** can only visit progress pages. He can modify only his own progress page: he can add finished task, modify it or delete.
+Regular **user** can only visit progress pages (by clicking the employee name on main page). He can modify only his own progress page: he can add finished task, modify it or delete.
 
 When you are logged in as **admin** on main page there appears drop down menu at the navigation bar with other links to the following pages:
 
