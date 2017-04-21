@@ -1,5 +1,5 @@
 # Career Levels
-Career Level is a program for tracking the employee progress at his career journey. Every user has to complete tasks to go to the next level. The program shows all tasks and benefits for each user. User with admin role can add, edit or remove tasks, benefits and user accounts. Regular user can edit only his finished tasks.
+Career Level is a web application for tracking the employee progress at his career journey. Every user has to complete tasks to go to the next level. The program shows all tasks and benefits for each user. User with admin role can add, edit or remove tasks, benefits and user accounts. Regular user can edit only his finished tasks.
 
 ## About web application
 The main page consists of the following components: *navigation bar*, *benefits*, *users*, *tasks* and *footer*.
